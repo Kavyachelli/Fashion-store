@@ -1,0 +1,143 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fff;
+}
+
+.cart-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.savings {
+    background: #e6ffed;
+    padding: 10px;
+    border-left: 4px solid green;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.address-section {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.address-section h3 {
+    margin-bottom: 10px;
+}
+
+.address-section label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.address-section input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: flex-start;
+    background: #fafafa;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    position: relative;
+}
+
+.cart-item img {
+    width: 100px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.item-details {
+    flex: 1;
+    margin-left: 15px;
+}
+
+.item-details h3 {
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+.seller {
+    color: gray;
+    font-size: 13px;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.old-price {
+    text-decoration: line-through;
+    font-size: 13px;
+    color: gray;
+    margin-left: 5px;
+}
+
+.offer {
+    color: red;
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.options {
+    margin-top: 8px;
+}
+
+.options select {
+    margin-left: 5px;
+    padding: 3px;
+}
+
+.delivery {
+    font-size: 12px;
+    color: green;
+    margin-top: 5px;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: red;
+    font-size: 18px;
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.place-order {
+    position: sticky;
+    bottom: 0;
+    background: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.place-order button {
+    background: #ff007f;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Your Account</title>
+    <link rel="stylesheet" href="account.css">
+</head>
+<body>
+
+    <div class="account-container">
+        <div class="back-btn">
+            <a href="fashion.html">← Back</a>
+        </div>
+
+        <h2>Manage Your Account</h2>
+
+        <form>
+            <!-- Mobile Number -->
+            <div class="form-group">
+                <label>Mobile Number*</label>
+                <input type="tel" placeholder="Enter your mobile number" required>
+            </div>
+
+            <!-- Full Name -->
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter full name" required>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="Enter email" required>
+            </div>
+
+            <!-- Alternate Mobile -->
+            <div class="form-group">
+                <label class="section-label">Alternate mobile number details</label>
+                <div class="mobile-input">
+                    <span class="country-code">+91</span>
+                    <input type="tel" placeholder="Alternate Mobile Number">
+                </div>
+                <small>This will help recover your account if needed</small>
+            </div>
+
+            <!-- Hint Name -->
+            <div class="form-group">
+                <input type="text" placeholder="Hint name">
+                <small>Add a name that helps you identify alternate number</small>
+            </div>
+
+            <!-- Save Button -->
+            <button type="submit" class="save-btn">SAVE DETAILS</button>
+
+            <!-- Delete Account -->
+            <button type="button" class="delete-btn">DELETE ACCOUNT</button>
+        </form>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fff;
+}
+
+.orders-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+.search-filter {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-filter input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.search-filter button {
+    padding: 8px 15px;
+    background: #8940ffef;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.order-card {
+    background: #fafafa;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.status {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.status.delivered {
+    color: green;
+}
+
+.status.cancelled {
+    color: red;
+}
+
+.order-details {
+    display: flex;
+    gap: 15px;
+}
+
+.order-details img {
+    width: 100px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.order-details h3 {
+    margin: 0;
+}
+
+.return {
+    font-size: 13px;
+    color: gray;
+}
+
+.cancel-text {
+    font-size: 13px;
+    color: red;
+}
+
+.rating {
+    margin-top: 8px;
+}
+
+.rating select {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    margin-top: 8px;
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    resize: none;
+}

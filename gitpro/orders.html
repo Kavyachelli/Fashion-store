@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders</title>
+    <link rel="stylesheet" href="orders.css">
+</head>
+<body>
+
+<div class="orders-container">
+
+    <h2>📦 My Orders</h2>
+
+    <!-- Search and Filter -->
+    <div class="search-filter">
+        <input type="text" placeholder="Search in orders...">
+        <button>Filter</button>
+    </div>
+
+    <!-- Order 1: Delivered -->
+    <div class="order-card delivered">
+        <p class="status delivered">Delivered on Thu, 15 May</p>
+        <div class="order-details">
+            <img src="https://th.bing.com/th/id/OIP.MPTEMYX3_g9VERvE41BCsAHaLI?w=202&h=304&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Product">
+            <div>
+                <h3>Women Yellow Printed Kurta</h3>
+                <p>Size: XL</p>
+                <p class="return">Exchange/Return window closed on Thu, 29 May</p>
+                <div class="rating">
+                    <label>Rate Product:</label>
+                    <select>
+                        <option>★★★★★</option>
+                        <option>★★★★☆</option>
+                        <option>★★★☆☆</option>
+                        <option>★★☆☆☆</option>
+                        <option>★☆☆☆☆</option>
+                    </select>
+                </div>
+                <textarea placeholder="Write your review..."></textarea>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order 2: Cancelled -->
+    <div class="order-card cancelled">
+        <p class="status cancelled">Cancelled on Sat, 10 May</p>
+        <div class="order-details">
+            <img src="https://theindianethnicco.com/cdn/shop/files/173_b84348e4-37f7-4abe-89dc-6d50e7946bc0.jpg?v=1694613173" alt="Product">
+            <div>
+                <h3>Women Floral Dress</h3>
+                <p>Size: M</p>
+                <p class="cancel-text">Cancelled as per your request</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
